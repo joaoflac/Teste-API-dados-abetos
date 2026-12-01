@@ -1,254 +1,314 @@
 {
   "scripts/aneel_decfec_ba.py": {
-    "mtime": 1791389971.3714335,
-    "seen": 1794580073.5009832,
-    "ast_hash": "7310d42a19306afaa5ee46f86368db1e",
-    "semantic_hash": "7310d42a19306afaa5ee46f86368db1e"
+    "mtime": 1791909659.2415273,
+    "seen": 1796158060.9590478,
+    "ast_hash": "1ca5e9fef57985c3c0f96c16ea0f07eb",
+    "semantic_hash": ""
   },
   "scripts/aneel_probe.py": {
-    "mtime": 1791388185.0088274,
-    "seen": 1794580073.5009909,
-    "ast_hash": "58223abe473400d89889e6c8100189e8",
-    "semantic_hash": "58223abe473400d89889e6c8100189e8"
+    "mtime": 1791219979.4533062,
+    "seen": 1796158060.9590497,
+    "ast_hash": "2c549c8acda3c83d458acae9ea8df616",
+    "semantic_hash": ""
   },
   "scripts/bndes_download_ba.py": {
-    "mtime": 1791388185.009706,
-    "seen": 1794580073.5009944,
-    "ast_hash": "c390c641a9181dba3ae17f0bf11950fb",
-    "semantic_hash": "c390c641a9181dba3ae17f0bf11950fb"
+    "mtime": 1791219000.044052,
+    "seen": 1796158060.9590514,
+    "ast_hash": "55f719052c6c755977010874b03f640f",
+    "semantic_hash": ""
   },
   "scripts/extrair_amostras_aneel_ba.py": {
-    "mtime": 1791388208.1864855,
-    "seen": 1794580073.5009966,
+    "mtime": 1791308216.4403794,
+    "seen": 1796158060.9590547,
     "ast_hash": "e4068d886718d577907dd9b638ba6c72",
     "semantic_hash": "e4068d886718d577907dd9b638ba6c72"
   },
   "scripts/gerar_amostras.py": {
-    "mtime": 1791391095.0151405,
-    "seen": 1794580073.5009983,
-    "ast_hash": "3a40691fb201d4409f43f83f0df91b3c",
-    "semantic_hash": "3a40691fb201d4409f43f83f0df91b3c"
+    "mtime": 1791909659.2453058,
+    "seen": 1796158060.9590561,
+    "ast_hash": "f892140c9ca29d9a2bfff98bb2bbf22c",
+    "semantic_hash": ""
   },
   "scripts/gerar_docx_executivo.js": {
-    "mtime": 1792172228.8682556,
-    "seen": 1794580073.5009997,
+    "mtime": 1796148503.0559542,
+    "seen": 1796158060.9590578,
     "ast_hash": "814315dc81005fa26b196974a825036b",
     "semantic_hash": "814315dc81005fa26b196974a825036b"
   },
   "scripts/gerar_planilha_amostras.py": {
-    "mtime": 1792172228.8697815,
-    "seen": 1794580073.501001,
+    "mtime": 1791909659.2489367,
+    "seen": 1796158060.9590595,
     "ast_hash": "fbb8676c7e1b32e250583ec716bf6de6",
     "semantic_hash": "fbb8676c7e1b32e250583ec716bf6de6"
   },
   "scripts/httpzip.py": {
-    "mtime": 1791388185.011474,
-    "seen": 1794580073.5010026,
-    "ast_hash": "1a90c78a2522fb17d9326ebc6c33ffbe",
-    "semantic_hash": "1a90c78a2522fb17d9326ebc6c33ffbe"
+    "mtime": 1791219226.9091437,
+    "seen": 1796158060.959061,
+    "ast_hash": "5e2e982d1763ef9d0be26ba8f3b7b003",
+    "semantic_hash": ""
   },
   "scripts/ibge_pib_per_capita_oficial.py": {
-    "mtime": 1791390132.158872,
-    "seen": 1794580073.5010037,
-    "ast_hash": "f1125e1832389b1da3bbc7cb1bb27df2",
-    "semantic_hash": "f1125e1832389b1da3bbc7cb1bb27df2"
+    "mtime": 1791909659.2507634,
+    "seen": 1796158060.9590642,
+    "ast_hash": "0ebf6e6c1641db594630d5e6936f8417",
+    "semantic_hash": ""
   },
   "scripts/siconfi_dca_ba.py": {
-    "mtime": 1791388185.0129168,
-    "seen": 1794580073.5010047,
-    "ast_hash": "243d87b317f715d2f5f086e4b9fdf46e",
-    "semantic_hash": "243d87b317f715d2f5f086e4b9fdf46e"
+    "mtime": 1791219650.6529322,
+    "seen": 1796158060.9590673,
+    "ast_hash": "cca39f51a7f43acb39f23620ad3855ef",
+    "semantic_hash": ""
   },
   "ANEEL_EXPLORACAO_VALORES_UNICOS_CTI.md": {
-    "mtime": 1792172228.8455186,
-    "seen": 1794580073.5010064,
+    "mtime": 1791909659.1905613,
+    "seen": 1796158060.9590688,
     "ast_hash": "e611c289d57f369f0ed2c9a1e15b4c79",
     "semantic_hash": "e611c289d57f369f0ed2c9a1e15b4c79"
   },
   "APIs_TERRITORIOS_SECTI_extracao_planilha.md": {
-    "mtime": 1792172228.847085,
-    "seen": 1794580073.5010083,
+    "mtime": 1796148502.4615498,
+    "seen": 1796158060.9590702,
     "ast_hash": "da7fb67d0911cefaac64e1ed82d5e075",
     "semantic_hash": "da7fb67d0911cefaac64e1ed82d5e075"
   },
   "OUTRAS_APIS_EXPLORACAO_VALORES_UNICOS_CTI.md": {
-    "mtime": 1792172228.8486474,
-    "seen": 1794580073.50101,
+    "mtime": 1796148502.4705532,
+    "seen": 1796158060.9590747,
     "ast_hash": "9316d721a943eeffef668ea7049b7080",
     "semantic_hash": "9316d721a943eeffef668ea7049b7080"
   },
   "RESULTADOS_AMOSTRAGEM.md": {
-    "mtime": 1795538008.106559,
-    "seen": 1795546148.69143,
+    "mtime": 1796148502.4909601,
+    "seen": 1796158060.9590814,
     "ast_hash": "f9702e2f7baa195706c27eca358ac8f6",
     "semantic_hash": ""
   },
   "automacao-hop-postgres/PLANO.md": {
-    "mtime": 1795544939.0034697,
-    "seen": 1795546148.6914327,
-    "ast_hash": "9523f10eb7ad4771395f587b0d500438",
+    "mtime": 1796148502.5780306,
+    "seen": 1796158060.959083,
+    "ast_hash": "2436e4a2c8ffb5f19234c8ef8df5f9d7",
     "semantic_hash": ""
   },
-  "graphify-out/converted/1449ea53-fe84-4547-8ac8-f6a465995958_df5f48d0.md": {
-    "mtime": 1794579890.1795528,
-    "seen": 1794580073.501014,
-    "ast_hash": "925adae232b59db7c5c5f7f39e30bb81",
-    "semantic_hash": "925adae232b59db7c5c5f7f39e30bb81"
-  },
-  "graphify-out/converted/TERRITORIOS_SECTI_Resumo_Executivo_Dados_1d5f63e8.md": {
-    "mtime": 1794579892.5771568,
-    "seen": 1794580073.5010152,
-    "ast_hash": "0e2ef65f4e3b3553207b45e3c75f7860",
-    "semantic_hash": "0e2ef65f4e3b3553207b45e3c75f7860"
-  },
-  "graphify-out/converted/TERRITORIOS_SECTI_Resumo_Executivo_Planilha_332cb148.md": {
-    "mtime": 1794579892.627571,
-    "seen": 1794580073.5010166,
-    "ast_hash": "0bd580bb857dc1885b1886e1a8125f24",
-    "semantic_hash": "0bd580bb857dc1885b1886e1a8125f24"
-  },
   "TERRITORIOS_SECTI_Resumo_Executivo_Dados.pdf": {
-    "mtime": 1794578122.7478247,
-    "seen": 1794580073.501018,
+    "mtime": 1796148502.5729682,
+    "seen": 1796158060.9590907,
     "ast_hash": "5b8d4fa57640afae79243415b9c51d92",
     "semantic_hash": "5b8d4fa57640afae79243415b9c51d92"
   },
   ".claude/settings.json": {
-    "mtime": 1795538008.0981915,
-    "seen": 1795546148.6888034,
+    "mtime": 1796148502.4535358,
+    "seen": 1796158060.959003,
     "ast_hash": "006012ec5a3dce23a1175d927b6408ad",
     "semantic_hash": ""
   },
   "automacao-hop-postgres/simulacao/simular_check_mudanca.py": {
-    "mtime": 1794589177.745336,
-    "seen": 1795546148.6888103,
-    "ast_hash": "18ea7bee5689e3d7cb7a56775659e3c8",
+    "mtime": 1796148502.6271834,
+    "seen": 1796158060.9590101,
+    "ast_hash": "bc8902f7f23d1cb8e21aef50bad45a40",
     "semantic_hash": ""
   },
   "automacao-hop-postgres/simulacao/simular_orquestracao.py": {
-    "mtime": 1794587964.72575,
-    "seen": 1795546148.688813,
-    "ast_hash": "372383f5bb6f55ff85647112c85c1a4c",
+    "mtime": 1796148502.6301856,
+    "seen": 1796158060.9590137,
+    "ast_hash": "e49821a751d269497f9b3759ff678011",
     "semantic_hash": ""
   },
   "orquestracao/docker-compose.yml": {
-    "mtime": 1795538008.1155953,
-    "seen": 1795546148.6888158,
+    "mtime": 1796148502.8409872,
+    "seen": 1796158060.9590876,
     "ast_hash": "265de05a75f02fdce22b6bbe9048d5a4",
     "semantic_hash": ""
   },
   "orquestracao/orquestrador_inep.py": {
-    "mtime": 1795544898.705364,
-    "seen": 1795546148.688818,
-    "ast_hash": "6e2dc0029961c91af0b08bbcb0b5647c",
+    "mtime": 1796148502.8609917,
+    "seen": 1796158060.959021,
+    "ast_hash": "5ee68a9540d45eed09f88dcd6d796f65",
     "semantic_hash": ""
   },
   "orquestracao/orquestrador_simulado.py": {
-    "mtime": 1795541053.1140256,
-    "seen": 1795546148.6888194,
+    "mtime": 1796148502.8659961,
+    "seen": 1796158060.959023,
     "ast_hash": "a768c83b5945ea5bc4263325e1fcd02b",
     "semantic_hash": ""
   },
   "orquestracao/probe_identificadores_mudanca_metadados.json": {
-    "mtime": 1795538008.1247358,
-    "seen": 1795546148.6888208,
+    "mtime": 1796148502.868991,
+    "seen": 1796158060.959025,
     "ast_hash": "b3ad98d240040470a50383d6844ea77e",
     "semantic_hash": ""
   },
   "pg-portatil/pg.ps1": {
-    "mtime": 1795544983.207387,
-    "seen": 1795546148.688822,
+    "mtime": 1796148503.0446796,
+    "seen": 1796158060.9590454,
     "ast_hash": "8459d56934c088d89c33d80d0b722ad1",
     "semantic_hash": ""
   },
   "scripts/etl_verificar_mudanca.py": {
-    "mtime": 1795538008.1381805,
-    "seen": 1795546148.689524,
+    "mtime": 1796148503.04999,
+    "seen": 1796158060.959053,
     "ast_hash": "55947797cb40496532ea2e5e6734e871",
     "semantic_hash": ""
   },
   "scripts/ibge_base_municipal.py": {
-    "mtime": 1795538008.1505823,
-    "seen": 1795546148.6903718,
+    "mtime": 1796148503.0571764,
+    "seen": 1796158060.9590626,
     "ast_hash": "342eeddc47b204fa9510464ad053c2b0",
     "semantic_hash": ""
   },
   "scripts/probe_identificadores_mudanca.py": {
-    "mtime": 1795538008.1516483,
-    "seen": 1795546148.6905515,
+    "mtime": 1796148503.059201,
+    "seen": 1796158060.959066,
     "ast_hash": "655109376db1229ff54428a2af850a27",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1795709890.5792122,
-    "seen": 1795709895.1747036,
-    "ast_hash": "e0569fdfa69cc3fa8ddbd86f58747cde",
+    "mtime": 1796158048.3198063,
+    "seen": 1796158060.9590716,
+    "ast_hash": "1026d020c9ca67ca473f81dc8852cbc3",
     "semantic_hash": ""
   },
   "MER_IBGE_INEP.md": {
-    "mtime": 1795544939.0034697,
-    "seen": 1795546148.6911826,
-    "ast_hash": "46a3bce7ad0e46c2fdf8274d28ce1424",
+    "mtime": 1796148502.4675522,
+    "seen": 1796158060.959073,
+    "ast_hash": "a4642dfaa8dafdae2a0a64b2b7da97a8",
     "semantic_hash": ""
   },
   "PENDENCIAS_E_PERGUNTAS.md": {
-    "mtime": 1795709890.5802124,
-    "seen": 1795709895.1750355,
-    "ast_hash": "6eba4daa4068fd0241367de75fcc585e",
+    "mtime": 1796158041.365618,
+    "seen": 1796158060.9590762,
+    "ast_hash": "6d7dd142c42f30eba4e8283150885544",
     "semantic_hash": ""
   },
   "PLANEJAMENTO_IBGE.md": {
-    "mtime": 1795544949.9813192,
-    "seen": 1795546148.6914275,
-    "ast_hash": "915d4ed33d4dfe60c2bb5aeb865a46f5",
+    "mtime": 1796148502.4858422,
+    "seen": 1796158060.9590802,
+    "ast_hash": "6d81d9e2f090c5caf3c62f4b3fd9807b",
     "semantic_hash": ""
   },
   "automacao-hop-postgres/analise/cine_hierarquia_cti.txt": {
-    "mtime": 1794584436.3886957,
-    "seen": 1795546148.6914349,
+    "mtime": 1796148502.5830312,
+    "seen": 1796158060.9590847,
     "ast_hash": "36fb7173ff0ab5c5836ced4ab17a2481",
     "semantic_hash": ""
   },
-  "graphify-out/converted/TERRITORIOS_SECTI_Amostras_CTI_1b1ba1ae.md": {
-    "mtime": 1794579892.4003947,
-    "seen": 1795546148.6916196,
-    "ast_hash": "c8873046e66969e8845454852b4572b3",
-    "semantic_hash": ""
-  },
   "orquestracao/PLANO_ORQUESTRACAO_ETL.md": {
-    "mtime": 1795544250.7441158,
-    "seen": 1795546148.6919734,
-    "ast_hash": "2c2bcdfc483d0e52d9a4b8ba86f56dcb",
+    "mtime": 1796148502.8399854,
+    "seen": 1796158060.9590864,
+    "ast_hash": "f3f09f74deaf6375d4816c05387b1bed",
     "semantic_hash": ""
   },
   "pg-portatil/README.md": {
-    "mtime": 1795545030.996058,
-    "seen": 1795546148.6919756,
-    "ast_hash": "e99728ad7839f2f80e0920e02aefc3d7",
+    "mtime": 1796148502.9518027,
+    "seen": 1796158060.9590888,
+    "ast_hash": "ff21a24fbe253de0d097315d2e2e0e21",
     "semantic_hash": ""
   },
   "orquestracao/orquestrador_apl.py": {
-    "mtime": 1795707006.3009205,
-    "seen": 1795707029.706166,
+    "mtime": 1796148502.8569844,
+    "seen": 1796158060.959019,
     "ast_hash": "5c16e9d2210f39d62ba6073a87652e2e",
     "semantic_hash": ""
   },
   "orquestracao/testes/07_teste_aproximacao.py": {
-    "mtime": 1795707893.7808187,
-    "seen": 1795707957.1907773,
+    "mtime": 1796148502.9408047,
+    "seen": 1796158060.9590414,
     "ast_hash": "feb21b9e303bb3f204e5728514445ca8",
     "semantic_hash": ""
   },
   "PLANEJAMENTO_APL.md": {
-    "mtime": 1795708350.1572168,
-    "seen": 1795708356.3993528,
+    "mtime": 1796148502.476907,
+    "seen": 1796158060.9590774,
     "ast_hash": "29171f04970bcbaace60acebf10283b2",
     "semantic_hash": ""
   },
   "PLANEJAMENTO_CRUD_CURADORIA.md": {
-    "mtime": 1795713755.7577302,
-    "seen": 1795713759.9179072,
+    "mtime": 1796148502.4846172,
+    "seen": 1796158060.959079,
     "ast_hash": "338f6f06342944631dcb19491aa991f2",
+    "semantic_hash": ""
+  },
+  "orquestracao/geo_sugerir.py": {
+    "mtime": 1796157312.2168968,
+    "seen": 1796158060.959016,
+    "ast_hash": "b8fd9fc0d1952adee224812a2732f476",
+    "semantic_hash": ""
+  },
+  "orquestracao/sql/01_controle.sql": {
+    "mtime": 1796148502.873995,
+    "seen": 1796158060.959026,
+    "ast_hash": "ede1ca7e6c784dc3d5dd8eacb079284e",
+    "semantic_hash": ""
+  },
+  "orquestracao/sql/02_carga_incremental.sql": {
+    "mtime": 1796148502.8755176,
+    "seen": 1796158060.9590278,
+    "ast_hash": "4a4a3c2083315258453c55233250356a",
+    "semantic_hash": ""
+  },
+  "orquestracao/sql/03_ibge_modelo.sql": {
+    "mtime": 1796148502.9105237,
+    "seen": 1796158060.959029,
+    "ast_hash": "31cb2042ef03f9e4b857bca60df198de",
+    "semantic_hash": ""
+  },
+  "orquestracao/sql/04_fk_ibge.sql": {
+    "mtime": 1796148502.9145238,
+    "seen": 1796158060.9590306,
+    "ast_hash": "333cfd2f1344fb4211b24fc4c826ac76",
+    "semantic_hash": ""
+  },
+  "orquestracao/sql/05_auditoria.sql": {
+    "mtime": 1796148502.9165258,
+    "seen": 1796158060.9590325,
+    "ast_hash": "ae139bcec1666c53e6a7741a487e3636",
+    "semantic_hash": ""
+  },
+  "orquestracao/sql/06_inep_modelo.sql": {
+    "mtime": 1796148502.9195244,
+    "seen": 1796158060.9590342,
+    "ast_hash": "bc79fc7fe5499d77cccb9fd39f38981b",
+    "semantic_hash": ""
+  },
+  "orquestracao/sql/07_apl_modelo.sql": {
+    "mtime": 1796148502.9210322,
+    "seen": 1796158060.9590354,
+    "ast_hash": "cf7972c947a4175f8927d2f04d20207c",
+    "semantic_hash": ""
+  },
+  "orquestracao/sql/08_geo_modelo.sql": {
+    "mtime": 1796157180.2699568,
+    "seen": 1796158060.9590364,
+    "ast_hash": "d410f592e426db4d57245a8d9565a559",
+    "semantic_hash": ""
+  },
+  "orquestracao/testes/03_teste_incremental.sql": {
+    "mtime": 1796148502.9250429,
+    "seen": 1796158060.9590375,
+    "ast_hash": "8ee5cf240dc880380f28c03118b2958d",
+    "semantic_hash": ""
+  },
+  "orquestracao/testes/05_teste_auditoria.sql": {
+    "mtime": 1796148502.9270399,
+    "seen": 1796158060.9590387,
+    "ast_hash": "0717b34237ba1e88cf883f3dd05fbe83",
+    "semantic_hash": ""
+  },
+  "orquestracao/testes/06_teste_inep.sql": {
+    "mtime": 1796148502.935992,
+    "seen": 1796158060.9590397,
+    "ast_hash": "29c6dcf79311d4eb3a6d4198900e5e8c",
+    "semantic_hash": ""
+  },
+  "orquestracao/testes/08_teste_geo.py": {
+    "mtime": 1796157328.5938237,
+    "seen": 1796158060.9590428,
+    "ast_hash": "bd39b4a90438f6417f87588b69003065",
+    "semantic_hash": ""
+  },
+  "pg-portatil/backup/painel.sql": {
+    "mtime": 1796148503.0408692,
+    "seen": 1796158060.9590437,
+    "ast_hash": "a201641ec3255ed309d45fcb767ca362",
     "semantic_hash": ""
   }
 }
