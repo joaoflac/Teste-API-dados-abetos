@@ -68,4 +68,4 @@ Só 27 dos 54 APLs da BA têm CNPJ. Resultado: 23 com o CNPJ na cidade-polo, 2 n
 
 ## 8. Pendências
 
-Ver `PENDENCIAS_E_PERGUNTAS.md`, item D11: confirmar Capela e a Piscicultura; corrigir o cacau no Supabase; incluir `apl` em `meta.v_linha_origem` e `meta.v_dicionario`.
+Ver `PENDENCIAS_E_PERGUNTAS.md`, item D11: confirmar Capela com a SECTI (a Piscicultura entra, decidido em 02/12; o Supabase é só referência e não será corrigido); incluir `apl` em `meta.v_linha_origem` e `meta.v_dicionario`.
