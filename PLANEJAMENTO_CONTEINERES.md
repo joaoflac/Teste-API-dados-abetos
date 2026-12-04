@@ -2,6 +2,8 @@
 
 Rascunho de 02/12/2026. Define **quais contêineres o Painel Territorial em CT&I terá na VPS compartilhada** e o que os cerca: rede, proxy, papéis, segredos, volumes, migração, ETL, deploy, convivência e fases. **Nada aqui foi executado:** o `orquestracao/docker-compose.yml` continua como está, e nenhuma linha de compose, Dockerfile ou script foi gravada. Os trechos abaixo são ilustrativos.
 
+**Decisão de 04/12 (prevalece sobre o texto abaixo onde divergir):** o projeto Compose `territorios` (`/opt/territorios/docker-compose.yml`) é do front, mantido por um colega e versionado no `territorios_secti`. O banco, o ETL e a API ficam num **projeto separado, `territorios-back`**, versionado num repositório novo de mesmo nome (pasta `../territorios-back`, `deploy/compose.yml`) e publicado em `/opt/territorios-back/` na VPS. Postgres **17.12**, contêiner `territorios-postgres`, volume `territorios-pgdata`, rede `territorios-back`, sem porta publicada (no ar e `healthy` desde 04/12).
+
 Base: `CLAUDE.md`, `PENDENCIAS_E_PERGUNTAS.md` (C2, C3, C4, D6), `orquestracao/PLANO_ORQUESTRACAO_ETL.md`, `PLANEJAMENTO_CRUD_CURADORIA.md` §4 (API), `PLANEJAMENTO_IBGE.md` §7B a §7D e `automacao-hop-postgres/PLANO.md` §0, §6 e §9c.
 
 **Toda tag de imagem citada está "a confirmar".** Nenhuma foi verificada no Docker Hub nesta sessão. Antes de fixar uma tag, rode na VPS `docker manifest inspect <imagem>:<tag>` (ou `docker pull`) e registre o digest com `docker inspect --format '{{index .RepoDigests 0}}' <imagem>:<tag>`.
@@ -232,6 +234,8 @@ O Vite já gera os caminhos com `base: '/territorios/'`. O navegador pede `/terr
 
 ### 4.1 Papéis
 
+> Superado por `PLANEJAMENTO_BANCO.md` (04/12).
+
 Os nomes reaproveitam os que já existem no repositório (`api_crud`, `etl`) e os do `PLANEJAMENTO_CRUD_CURADORIA.md` §4 (`web_anon`, `curador`). Nenhum nome novo além do mínimo.
 
 | Papel | LOGIN | O que pode | Quem usa |
@@ -295,6 +299,8 @@ E o `pre_request` **fica fora do schema exposto** (`audit.pre_request`, §7.3).
 
 ### 5.2 Backup
 
+> Superado por `PLANEJAMENTO_BANCO.md` (04/12).
+
 - **Cron do host, 02:30, antes do ETL:**
   ```bash
   docker exec territorios-postgres pg_dump -U postgres -d painel -Fc --exclude-table-data='stg.*' \
@@ -307,6 +313,8 @@ E o `pre_request` **fica fora do schema exposto** (`audit.pre_request`, §7.3).
 - **Produção passa a ser a fonte da verdade.** O dump de produção **não vai para o git**, porque `audit.evento` guarda usuário e IP de quem editou. O `pg-portatil/backup/painel.sql` versionado vira **base de desenvolvimento**: depois da virada (fase 1), a curadoria feita na VPS não volta para ele.
 
 ### 5.3 Migração do `pg-portatil` para a VPS
+
+> Superado por `PLANEJAMENTO_BANCO.md` (04/12).
 
 O dump já contém **01 a 07** (schemas `apl`, `audit`, `bndes`, `etl`, `ibge`, `inep`, `meta`, `stg`, com dados e grants). **Não há `geo`**, porque o `08` ainda não foi aplicado (D12). Também não há o schema `curadoria` (F1 do CRUD, não implementado).
 
