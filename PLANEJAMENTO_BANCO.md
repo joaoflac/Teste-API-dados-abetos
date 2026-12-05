@@ -71,11 +71,11 @@ Pré-requisito: `09` escrito e testado (§4).
 |---|---|---|
 | 1 | VPS | como `postgres`, sem `SET ROLE`: criar `dono`, `api_crud` e `etl` (`CREATE ROLE ... NOLOGIN`) |
 | 2 | VPS | `ALTER DATABASE painel OWNER TO dono` |
-| 3 | VPS e PC | na VPS, `chmod 700 /opt/territorios-back/backup`; no PC, `pg.ps1 backup` se o banco local mudou e `scp` do `painel.sql`, do `08` e do `09` para `/opt/territorios-back/backup/` |
+| 3 | VPS e PC | na VPS, `chmod 700 /opt/territorios-back/backup`; no PC, `pg.ps1 backup` se o banco local mudou e `scp` do `painel.sql`, do `08`, do `09`, do `10` e do `11` para `/opt/territorios-back/backup/` |
 | 4 | VPS | restaurar o dump (comando abaixo) |
-| 5 | VPS | aplicar o `08` e depois o `09`, com o mesmo comando |
+| 5 | VPS | aplicar o `08`, o `09`, o `10` (`10_rnp_ict.sql`: colunas manuais `ies.ict` e `ies_local.rnp`, nulas = não verificado) e o `11` (`11_geo_imagem.sql`: várias imagens por entidade, só a chave do objeto no bucket), nessa ordem, com o mesmo comando |
 | 6 | VPS | `ALTER ROLE etl LOGIN` e `\password etl` |
-| 7 | VPS | registrar `01` a `09` em `meta.migracao` |
+| 7 | VPS | registrar `01` a `11` em `meta.migracao` |
 | 8 | VPS | conferir (abaixo) |
 
 ```bash
@@ -99,6 +99,7 @@ docker compose exec -T postgres psql -U postgres -d painel -v ON_ERROR_STOP=1 -1
   docker exec territorios-postgres pg_dump -U postgres -d painel -Fc --exclude-table-data='stg.*' > painel_$(date +%F).dump
   docker exec territorios-postgres pg_dumpall -U postgres --roles-only > papeis_$(date +%F).sql
   ```
+- **Imagens (decidido em 05/12: pasta + nginx, não bucket S3):** o `pg_dump` não leva os arquivos. Quando o volume `territorios-imagens` existir, o script ganha `tar -czf imagens_$(date +%F).tgz -C <ponto de montagem do volume> .`. Regras de leitura, envio e operação: seção geo do artifact "DER do banco painel" e `sql/11_geo_imagem.sql`.
 - Retenção: 14 diários e o do dia 1 de cada mês por 12 meses.
 - **Cópia fora da VPS**, destino a definir.
 - Restauração de teste mensal num banco à parte, com conferência das contagens.

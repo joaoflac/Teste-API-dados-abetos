@@ -13,6 +13,7 @@ O código do painel fica em outro repositório: `territorios_secti`, branch `red
 ## Tarefa atual (atualizar ao fim de cada sessão)
 
 **04/12: plano do banco `painel` na VPS em `PLANEJAMENTO_BANCO.md`** (Postgres já no ar; próximo: `09_papeis_producao.sql`).
+**05/12 (no `territorios-back`, sem commit):** `sql/10_rnp_ict.sql` (`inep.ies.ict` por sede e `inep.ies_local.rnp` por campus, boolean nulo = não verificado, marcados só no CRUD: sem fonte aberta compatível com ETL) e `sql/11_geo_imagem.sql` (`geo.imagem`: várias imagens por `geo.local`, só a chave relativa do arquivo, uma capa). Testes `testes/10_` e `11_` passaram num banco descartável restaurado do dump. Armazenamento das imagens: **pasta + nginx** (não S3; MinIO comunitário arquivado), com serviço de upload próprio, porque o PostgREST não recebe arquivo. `inep.ies.co_municipio_sede` segue sem FK (decidido). Ordem na VPS: dump, 08, 09, 10, 11. Arquitetura no artifact "DER do banco painel" (seção geo). O `painel` local desta máquina está vazio (só o dump de 01/12 em `pg-portatil/backup/`).
 
 **04/12: ETL, SQL e compose agora vivem em `../territorios-back` (repositório novo). Editar só lá;** a pasta `orquestracao/` daqui está **congelada** até ser removida.
 
